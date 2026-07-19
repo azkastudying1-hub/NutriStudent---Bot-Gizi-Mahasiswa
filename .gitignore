@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+.cache
+temp_*.txt
+tmp_*
+index.faiss
+index.pkl
+
+# IDE / editor
+.vscode/
+*.code-workspace
+.idea/
+*.iml
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+
+# Logs / backups
+*.log
+*.bak
+*.orig
